@@ -1,103 +1,117 @@
 ---
-# Change these five lines as soon as you copy this starter.
-title: Hibben Center
+title: The Hibben Center for Archeological Research
 author: Lillian Brucker
-category: Academic Building                  # change to a category from the student guide
-header-image: hibben-center-today.jpg   # the filename of your own image
+category: Academic Building
+header-image: hibben-center-today.jpg
 header-caption: ZIM CSWR UNM Archives UNMA 028 Box 2, Hibben Center for Archeology Research exterior building sign
-
-# Fill these in later, once your research is under way.
-card-description: Replace this with two sentences that summarize the story your essay tells and why it matters.
-start:                                   # the year your story begins, shown on the map
-
-# Leave this line as it is.
+card-description: The history of the Hibben Center and its establishment at the University of New Mexico. The center serves as a pillar for archaeological research, education and preservation of cultural stories of the past.
+start: 1920
 layout: essay
 ---
 
-This first paragraph should give readers a quick way into your topic. Start with a scene, a question, a surprising fact, or a problem your essay will explain. You do not need to summarize everything here. Help the reader understand why this campus place, person, organization, object, or event deserves attention.
+The Hibben center for Archeological research is located on the western edge of the University of New Mexico’s campus. The building itself isn’t well known amongst many of the students on campus, but for a small group it serves as a pillar for archaeological research, education and preservation of cultural stories of the past.
 
-Keep the above lead paragraph first. Do not put an image, a heading, or any other component above it.
+## Establishment of the Hibben Center
 
-## Main Story
-
-Use this section to tell the most important part of the history. Keep paragraphs short enough for online reading. A good paragraph usually develops one idea, source, moment, or change over time.
-
-Use specific evidence from the archive. Name dates, people, places, decisions, conflicts, renovations, controversies, or missing records when they matter. The goal is not just to list facts. The goal is to explain what those facts reveal about UNM and its history.
-
-<!-- Full-width figure. This is the default for any landscape photo wider than about 700px.
-     image-path is just the filename: upload your images into this essay's folder,
-     next to index.md. -->
+The center was completed in June 2002, officially dedicated on October 8th, 2002. The use of the name ‘Hibben’ was incredibly important as it honored Dr. Frank C. Hibben, a former Director of the Maxwell museum and professor at UNM. The center was established to honor his legacy and give future generations access to his love for archeology.
 
 {% include images/figure.html
   class="img-center"
   width="100%"
-  caption="Replace this caption. Say why the image matters, not just what it shows, then cite where you found it: [Center for Southwest Research](https://econtent.unm.edu/), collection and box number."
-  image-path="sample-archive-photo.jpg"
+  caption="The Hibben Center dedication plaque, dated 2002, recognizing Dr. Frank C. Hibben's generosity and contributions to archaeological research at UNM. Source: [New Mexico Digital Collections](https://nmdc.unm.edu/digital/collection/ULPhotoImag/id/2851/rec/16)."
+  image-path="hibben-plaque.webp"
 %}
 
-Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
+The building itself isn’t only for holding classes, it holds major collects of archeological material. The building features a publicly accessible auditorium and atrium for events, staff offices, seminar rooms and a teaching laboratory. It also houses one of the largest collections of archaeological artifacts within New Mexico.
 
-## What Changed
+The decision to build the Hibben center came for a need for more storage space for archeological materials, and for specialized holding to keep proper preservation of materials. So, Director Bawden collaborated with Dr. Hibben to create the Center, and Hibben not only helped oversea the project but provided funding and gifted objects from his personal collection into the museum.
 
-Use this section to explain change over time. What did your topic used to be? How did people use it, describe it, fund it, argue about it, rename it, neglect it, preserve it, or forget it?
+[The Frank Hibben Center: a place for connection and community | UNM UCAM Newsroom](https://news.unm.edu/news/the-frank-hibben-center-a-place-for-connection-and-community)
 
-This is a good place to connect your specific topic to a larger campus pattern: enrollment growth, architecture, student life, race, gender, labor, protest, public memory, administration, technology, or access.
+## The Need for Archeological Preservation
 
-<!-- Carousel: use when you have three or more images that belong together but do not
-     each need their own paragraph. Images are split on commas, captions on the | character.
-     Carousel captions are plain text: Markdown links will NOT work here, so write out
-     the collection name and box number instead of linking. -->
+Long before the Hibben Center was established, the University of New Mexico was already an important intuition for southwest archeology. Beginning in the 1920s and the following decades, UNM researchers conducted archeological investigations throughout Chaco Canyon, these digs produced a large collection of artifacts. So as the decades went on, the need for storage for these pieces became increasingly important for the university.
 
-{% assign images =
-"sample-archive-photo.jpg,
-sample-second-photo.jpg,
-sample-primary-source.jpg" | split: ','
+And as the collection grew, so they knew they needed proper storage and preservation facilities. For years these collections were stored around campus, located in places that weren’t designed for museum storage, causing many objects to get damaged or lost. So recognizing this need, UNM began planning the Hibben center.
+
+## Construction and the National Park Service Partnership
+
+Frank Hibben committed $3 million dollars to the building of the Hibben Center in to aid in the building process, only if the NSP would also contribute 3 million. This provided the foundation for a partnership between UNM and the National park service. Construction of Hibben Center completed in June 2002.
+
+{% include images/figure.html
+  class="img-center"
+  width="100%"
+  caption="The Hibben Center groundbreaking ceremony, marking the transition from planning to physical construction. Source: Center for Southwest Research, UNM Archives, Box Anthropology, File 15."
+  image-path="hibben-groundbreaking.webp"
 %}
 
-{% assign headers =
-"Replace with a short slide title,
-Replace with a short slide title,
-Replace with a short slide title" | split: ','
+The actual building on campus is four-stories tall and is approximately 37565 square feet.
+
+And even through the building was open, it wasn’t complete. The National Park service still needed to construct their designated area in the Centre. Those constructions completed in April 2007, the NPS completed construction on the second and third floor, this space was for the Chaco collection.
+
+[History Thursday: Forging New Relationships 1985-2006 | Maxwell Museum](https://maxwellmuseum.unm.edu/news-events/blog/history-thursday-forging-new-relationships-1985-2006) and [New Museum Facility - Chaco Culture National Historical Park (U.S. National Park Service)](https://www.nps.gov/chcu/learn/news/museum-facility.htm)
+
+## Evidence of the UNM and National Park Service Partnership
+
+A memorandum dated September 18, 2001, from Julie C. Weaks and Judy K. Jones to C. W. Wilson documents the proposed partnership between UNM and the National Park Service. The memorandum states that Hibben's financial contribution was dependent on the National Park Service providing the same amount through federal funding.
+
+The memorandum states, “Dr. Hibben has committed $3 million for the Center, contingent on the same amount being provided by NPS through the federal appropriations process.”
+
+{% include typography/aside.html
+  class="center"
+  text="Dr. Hibben has committed $3 million for the Center, contingent on the same amount being provided by NPS through the federal appropriations process. (September 18, 2001 memorandum)"
 %}
-
-{% assign captions =
-"Replace this caption. Explain what this slide shows and why it matters. Center for Southwest Research, collection name, box number.|
-Replace this caption. Every slide needs one. Center for Southwest Research, collection name, box number.|
-Replace this caption. Plain text only in carousels, so spell out the source instead of linking. Center for Southwest Research, collection name, box number." | split: '|'
-%}
-
-{% include images/carousel.html
-  images=images
-  headers=headers
-  captions=captions
-%}
-
-Delete the carousel if you do not have a set of images that works this way. Three related photographs, a series of floor plans, or a run of newspaper clippings are all good candidates. Two images that need to be compared directly are usually better as a pair than as a carousel.
-
-## Evidence
-
-Use this section to show readers a document, not just a photograph. Scanned letters, meeting minutes, ledgers, clippings, and blueprints all reward close looking, and they prove you spent time in the boxes.
-
-<!-- Portrait documents are the exception to the full-width rule. A tall scan at 100%
-     is over 1200px tall and swallows the screen, so center it and leave it near 55%.
-     Keep it centered, not floated. -->
 
 {% include images/figure.html
   class="img-center"
   width="55%"
-  caption="Replace this caption. Tell readers what to notice in the document and why it changes how they should understand your topic. Cite the collection, box, and folder."
-  image-path="sample-primary-source.jpg"
+  caption="A memorandum dated September 18, 2001, documenting the proposed financial arrangements between UNM and the National Park Service. Item three establishes the conditions of Dr. Hibben's $3 million contribution. Source: Center for Southwest Research, UNM Archives, Box Anthropology, File 15."
+  image-path="hibben-funding-memo.webp"
 %}
 
-Explain what the document says, what it does not say, and how it fits the story. A source you actually read and explain is worth more than three you only mention.
+The document provides evidence of the financial partnership that helped establish the Hibben Center. However, it does not confirm that the National Park Service had already secured the funding at the time the memorandum was written.
 
+## The Smith Family Totem Pole
 
-End by returning to the present. How should readers see this campus place, person, organization, object, or event differently after reading your essay? Point to continued use, memory, loss, gaps in the archive, or campus change rather than announcing a conclusion.
+If you are to go into the Center now you would find a modern building with a striking totem in the center. This totem is the Smith Family totem pole from the Tlowitsis village of Kalugwis. Dr. Hibben stole this totem and sent it back to UNM, where it originally stood in front of Scholes Hall, but in 2017 it was finally acknowledged and moved inside, to where it could be cared for, with and acknowledgement of the university’s wrongdoing. On the Tlowitsis nation’s request.
+
+[The Smith Family Totem Pole | Maxwell Museum](https://maxwellmuseum.unm.edu/exhibits/permanent/smith-family-totem-pole)
+
+## About the centers namesake: Dr. Frank C. Hibben
+
+Dr. Frank Hibben was an incredibly influential figure in the development of anthropology and archeology at the University of New Mexico. He was born in 1910, and got involved with the university in the 1930s, just a couple years after the depart was initiated. He was officially asked to teach at UNM in 1933 and was asked to help establish a campus museum, which ended up being the Maxwell museum. He adopted the role of sole caretaker to the university collection soon became overwhelming, especially after he took a year away from UNM, coming back to many pieces of the collection being damaged or even lost.
+
+{% include images/figure.html
+  class="img-center"
+  width="55%"
+  caption="Dr. Frank Hibben at Chaco Canyon during the 1940s, illustrating his involvement in Southwestern archaeological research. Source: [Maxwell Museum of Anthropology, History Thursday](https://maxwellmuseum.unm.edu/news-events/blog/history-thursday-first-decades-continued)."
+  image-path="hibben-chaco.webp"
+%}
+
+Throughout his career at the university, he had many roles, professor, curator, and eventually the director of the Museum of Anthropology. His work at UNM help expand and contribute the archeologic collections on campus and played an instrumental role in developing UNMs reputation for southwestern archeological research. As he was helping finance the Hibben center, he also created a trust to support graduate students in anthropology, the fellowships highest priority is to support Native American Graduates.
+
+{% include images/figure.html
+  class="img-center"
+  width="55%"
+  caption="Dr. Frank Hibben beside a chalkboard displaying an illustration of pottery, circa 1940s-1950s, reflecting his role in archaeological education. Source: [Maxwell Museum of Anthropology, History Thursday](https://maxwellmuseum.unm.edu/news-events/blog/history-thursday-first-decades-continued)."
+  image-path="hibben-teaching.webp"
+%}
+
+[Department History :: Anthropology | The University of New Mexico](https://anthropology.unm.edu/about-us/history.html)
+
+He died on June 11th, 2002, he never got to attend the opening to the Centre he helped create, and that is why the university decided to put his name on the building. Opting to have the dedication ceremony October 8th, 2002. He dedicated thirty-seven years of his life to this university and having the Hibben center thriving with aspiring students still checking anthropology out, is the best thank you to Dr. Frank Hibben.
 
 {% capture bibliography %}
-- Replace this with your first source. Include enough detail that someone else could find it: collection name, box, and folder for archival material.
-- Replace this with your second source.
-- Replace this with your third source.
+- University of New Mexico, UCAM Newsroom. [The Frank Hibben Center: a place for connection and community](https://news.unm.edu/news/the-frank-hibben-center-a-place-for-connection-and-community).
+- Maxwell Museum of Anthropology. [History Thursday: Forging New Relationships 1985-2006](https://maxwellmuseum.unm.edu/news-events/blog/history-thursday-forging-new-relationships-1985-2006).
+- U.S. National Park Service, Chaco Culture National Historical Park. [New Museum Facility](https://www.nps.gov/chcu/learn/news/museum-facility.htm).
+- Maxwell Museum of Anthropology. [The Smith Family Totem Pole](https://maxwellmuseum.unm.edu/exhibits/permanent/smith-family-totem-pole).
+- University of New Mexico, Department of Anthropology. [Department History](https://anthropology.unm.edu/about-us/history.html).
+- Maxwell Museum of Anthropology. [History Thursday: The First Decades continued](https://maxwellmuseum.unm.edu/news-events/blog/history-thursday-first-decades-continued). April 23, 2020.
+- New Mexico Digital Collections. [Hibben Center dedication plaque](https://nmdc.unm.edu/digital/collection/ULPhotoImag/id/2851/rec/16).
+- ZIM CSWR UNM Archives, UNMA 028, Box 2. Hibben Center for Archeology Research exterior building sign.
+- Weaks, Julie C., and Judy K. Jones. Memorandum to C. W. Wilson, titled Hibben Center. September 18, 2001. Center for Southwest Research, UNM Archives, Box Anthropology, File 15.
+- Hibben Center groundbreaking ceremony photograph. Undated. Center for Southwest Research, UNM Archives, Box Anthropology, File 15.
 {% endcapture %}
 
 {% include typography/bibliography.html
