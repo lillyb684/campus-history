@@ -19,7 +19,7 @@ The center was completed in June 2002, officially dedicated on October 8th, 2002
   class="img-center"
   width="100%"
   caption="The Hibben Center dedication plaque, dated 2002, recognizing Dr. Frank C. Hibben's generosity and contributions to archaeological research at UNM. Source: [New Mexico Digital Collections](https://nmdc.unm.edu/digital/collection/ULPhotoImag/id/2851/rec/16)."
-  image-path="hibben-plaque.webp"
+  image-path="hibben-plaque.jpg"
 %}
 
 The building itself isn’t only for holding classes, it holds major collects of archeological material. The building features a publicly accessible auditorium and atrium for events, staff offices, seminar rooms and a teaching laboratory. It also houses one of the largest collections of archaeological artifacts within New Mexico.
@@ -42,7 +42,7 @@ Frank Hibben committed $3 million dollars to the building of the Hibben Center i
   class="img-center"
   width="100%"
   caption="The Hibben Center groundbreaking ceremony, marking the transition from planning to physical construction. Source: Center for Southwest Research, UNM Archives, Box Anthropology, File 15."
-  image-path="hibben-groundbreaking.webp"
+  image-path="hibben-groundbreaking.jpg"
 %}
 
 The actual building on campus is four-stories tall and is approximately 37565 square feet.
@@ -66,7 +66,7 @@ The memorandum states, “Dr. Hibben has committed $3 million for the Center, co
   class="img-center"
   width="55%"
   caption="A memorandum dated September 18, 2001, documenting the proposed financial arrangements between UNM and the National Park Service. Item three establishes the conditions of Dr. Hibben's $3 million contribution. Source: Center for Southwest Research, UNM Archives, Box Anthropology, File 15."
-  image-path="hibben-funding-memo.webp"
+  image-path="hibben-funding-memo.jpg"
 %}
 
 The document provides evidence of the financial partnership that helped establish the Hibben Center. However, it does not confirm that the National Park Service had already secured the funding at the time the memorandum was written.
@@ -85,7 +85,7 @@ Dr. Frank Hibben was an incredibly influential figure in the development of anth
   class="img-center"
   width="55%"
   caption="Dr. Frank Hibben at Chaco Canyon during the 1940s, illustrating his involvement in Southwestern archaeological research. Source: [Maxwell Museum of Anthropology, History Thursday](https://maxwellmuseum.unm.edu/news-events/blog/history-thursday-first-decades-continued)."
-  image-path="hibben-chaco.webp"
+  image-path="hibben-chaco.jpg"
 %}
 
 Throughout his career at the university, he had many roles, professor, curator, and eventually the director of the Museum of Anthropology. His work at UNM help expand and contribute the archeologic collections on campus and played an instrumental role in developing UNMs reputation for southwestern archeological research. As he was helping finance the Hibben center, he also created a trust to support graduate students in anthropology, the fellowships highest priority is to support Native American Graduates.
@@ -94,7 +94,7 @@ Throughout his career at the university, he had many roles, professor, curator, 
   class="img-center"
   width="55%"
   caption="Dr. Frank Hibben beside a chalkboard displaying an illustration of pottery, circa 1940s-1950s, reflecting his role in archaeological education. Source: [Maxwell Museum of Anthropology, History Thursday](https://maxwellmuseum.unm.edu/news-events/blog/history-thursday-first-decades-continued)."
-  image-path="hibben-teaching.webp"
+  image-path="hibben-teaching.jpg"
 %}
 
 [Department History :: Anthropology | The University of New Mexico](https://anthropology.unm.edu/about-us/history.html)
