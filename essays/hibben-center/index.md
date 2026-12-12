@@ -42,7 +42,7 @@ Frank Hibben committed $3 million dollars to the building of the Hibben Center i
   class="img-center"
   width="100%"
   caption="The Hibben Center groundbreaking ceremony, marking the transition from planning to physical construction. Source: Center for Southwest Research, UNM Archives, Box Anthropology, File 15."
-  image-path="hibben-groundbreaking.jpg"
+  image-path="hibben-ground-breaking.jpg"
 %}
 
 The actual building on campus is four-stories tall and is approximately 37565 square feet.
