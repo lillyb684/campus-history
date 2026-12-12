@@ -91,7 +91,6 @@ Use this section to show readers a document, not just a photograph. Scanned lett
 
 Explain what the document says, what it does not say, and how it fits the story. A source you actually read and explain is worth more than three you only mention.
 
-## Why This History Matters
 
 End by returning to the present. How should readers see this campus place, person, organization, object, or event differently after reading your essay? Point to continued use, memory, loss, gaps in the archive, or campus change rather than announcing a conclusion.
 
